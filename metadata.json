@@ -1,0 +1,6 @@
+{
+  "name": "ClipForge Studio",
+  "description": "Professional browser-based multi-track video editor with real-time canvas preview, audio mixing, text & subtitles, and local MP4/WebM export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
