@@ -1,48 +1,51 @@
 # 🚀 ClipForge Studio
+
 ### AI-Powered Browser-Based Video Editing Platform
 
 **ClipForge Studio** is a modern, browser-based video editing platform designed to bring professional editing capabilities and AI-powered creative workflows together in one place.
 
-The project aims to make video editing more accessible through a feature-rich editing environment, modern web technologies, and a local-first architecture without mandatory paid cloud services.
+Our vision is to make video editing more accessible through a feature-rich editing environment, modern web technologies, and a local-first architecture without mandatory paid cloud services.
 
-<p align="center">
-  <strong>🎬 Create • Edit • Enhance • Export</strong>
-</p>
+\<p align="center">   \<strong>🎬 Create • Edit • Enhance • Export\</strong> \</p>
 
 ---
 
 ## 📸 Project Preview
 
-> Add your actual editor screenshots here.
+\<p align="center">   \<img src="assets/clipforge-studio-preview\.webp" alt="ClipForge Studio - AI-Powered Video Editing Platform" width="100%"> \</p>
 
-<!-- Replace these placeholders with your screenshots -->
-<!-- ![ClipForge Studio Editor](screenshots/editor-preview.png) -->
+\<p align="center">   \<em>Professional-style video editing experience directly in your browser.\</em> \</p>
 
 ---
 
 ## ✨ Key Features
 
 ### 🎬 Video Editing Workspace
+
 - Multi-track editing timeline.
-- Video, image, and audio media library.
+- Media library for video, image, and audio assets.
 - Preview canvas for viewing edited content.
 - Inspector panel for editing selected elements.
 - Text, overlays, and effects workspace.
 - Audio tracks and editing controls.
 
 ### 🤖 AI-Powered Creative Workflows
-- Google Gemini AI integration in development.
+
+- Google Gemini AI integration.
 - AI-assisted creative workflow capabilities.
 - Designed to make editing tasks smarter and more accessible.
 - AI availability and usage depend on the configured model and applicable API quotas.
 
 ### ⚡ Modern Rendering Technology
+
 - WebGPU rendering support detection.
-- Modern browser-based rendering architecture.
-- WebCodecs and browser media processing technologies.
-- Performance-focused editing workflow.
+- WebGL2 graphics compatibility.
+- WebCodecs-based browser media processing.
+- Canvas-based visual composition.
+- Performance-focused editing architecture.
 
 ### 💾 Local-First Project Management
+
 - Local project storage.
 - ZIP-based project backup and restoration.
 - Original media asset preservation in project backups.
@@ -50,6 +53,7 @@ The project aims to make video editing more accessible through a feature-rich ed
 - Missing media asset detection and relinking support.
 
 ### 💰 Zero-Budget Philosophy
+
 - No mandatory paid cloud storage.
 - Local storage as the default option.
 - Optional S3-compatible storage.
@@ -60,20 +64,20 @@ The project aims to make video editing more accessible through a feature-rich ed
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| React | User interface |
-| TypeScript | Type-safe application development |
-| Vite | Development and build tooling |
-| Tailwind CSS | Interface styling |
-| WebGPU | Modern GPU rendering support |
-| WebGL2 | Graphics compatibility |
-| WebCodecs | Browser media processing |
-| Canvas API | Visual composition |
-| Web Audio API | Audio processing |
-| IndexedDB | Browser-side project storage |
-| Google Gemini AI | AI-powered creative workflows |
-| Node.js / Express | Backend services |
+| Technology        | Purpose                           |
+| ----------------- | --------------------------------- |
+| React             | User interface                    |
+| TypeScript        | Type-safe application development |
+| Vite              | Development and build tooling     |
+| Tailwind CSS      | Interface styling                 |
+| WebGPU            | Modern GPU rendering support      |
+| WebGL2            | Graphics compatibility            |
+| WebCodecs         | Browser media processing          |
+| Canvas API        | Visual composition                |
+| Web Audio API     | Audio processing                  |
+| IndexedDB         | Browser-side project storage      |
+| Google Gemini AI  | AI-powered creative workflows     |
+| Node.js / Express | Backend services                  |
 
 ---
 
@@ -94,7 +98,7 @@ The goal is to continuously improve the editor's capabilities, performance, and 
 
 ## 🚧 Development Status
 
-<strong>Active Development — Work in Progress</strong>
+**Active Development — Work in Progress**
 
 ClipForge Studio is under continuous development. Features, integrations, performance, and compatibility are being improved over time.
 
@@ -102,7 +106,7 @@ Some advanced capabilities may still be experimental or under development.
 
 ---
 
-## 🗺️ Roadmap
+## 🗺️ Development Roadmap
 
 - [x] Main video editor interface
 - [x] Media library and editing workspace
@@ -183,8 +187,10 @@ If you explore the project, feel free to share your feedback.
 
 ## 👨‍💻 Developer
 
-**Project:** ClipForge Studio  
-**GitHub:** https://github.com/gurjaraman9143-creator/clipforge-studio
+**Project:** ClipForge Studio
+
+**GitHub Repository:**
+[https://github.com/gurjaraman9143-creator/clipforge-studio](https://github.com/gurjaraman9143-creator/clipforge-studio)
 
 ---
 
@@ -196,6 +202,6 @@ Your feedback and support are appreciated!
 
 ---
 
-<p align="center">
-  <strong>Built with passion for creative technology and AI-powered video editing. 🚀</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Built with passion for creative technology and AI-powered video editing. 🚀\</strong>
+\</p>
